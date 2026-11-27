@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+*.request.json
+*.answer.json
+*.part
+validator.exe
+build/
+inputs/
+reports/
+*.o
+*.tmp
+
